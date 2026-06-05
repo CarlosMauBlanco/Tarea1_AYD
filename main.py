@@ -2,11 +2,11 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-@app.route("/cancion", methods=["GET"])
+@app.route("/album", methods=["GET"])
 def cancion():
     return jsonify({
         "Nombre": "Carlos Mauricio Blanco Valencia",
-        "Cancion_Favorita": "Lamento Boliviano"
+        "Album_Favorito": "Balas Perdidas"
     })
 
 if __name__ == "__main__":
